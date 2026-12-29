@@ -149,4 +149,77 @@ Se identificó una configuración desactualizada que impedía el acceso legítim
 
 **Estado:** corregido y verificado durante el laboratorio.
 
-**Recomendación:** mantener actualizado el
+**Recomendación:** mantener actualizado el inventario de red y verificar las reglas del firewall después de modificar el direccionamiento.
+
+## Alcance y limitaciones
+
+- Las pruebas se realizaron exclusivamente en máquinas virtuales autorizadas.
+- Los resultados de segmentación corresponden a los flujos de tráfico evaluados.
+- No se comprobó que el acceso administrativo a pfSense estuviera restringido exclusivamente a Parrot.
+- HTTPS se planteó como recomendación y no como una implementación finalizada.
+- La documentación de la evaluación mediante Nikto quedó pendiente.
+
+## Competencias desarrolladas
+
+- Fundamentos de redes TCP/IP.
+- Direccionamiento IPv4 y subredes.
+- Configuración de gateways y rutas.
+- Administración básica de pfSense.
+- Segmentación de redes LAN y DMZ.
+- Configuración de reglas de firewall.
+- Interpretación de registros de seguridad.
+- Diagnóstico de problemas de conectividad.
+- Administración básica de Linux.
+- Virtualización con VirtualBox.
+- Análisis de tráfico de red.
+- Documentación técnica.
+- Trabajo en equipo.
+
+## Evidencias del laboratorio
+
+### 1. Verificación de servicios mediante Nmap
+![Escaneo Nmap](evidencias/01-nmap.png)
+
+### 2. Configuración de interfaces LAN y DMZ
+![Interfaces pfSense](evidencias/02-interfaces-lan-dmz.png)
+
+### 3. Identificación de la regla LAN incorrecta
+![Regla LAN anterior](evidencias/03-regla-lan-anterior.png)
+
+### 4. Análisis de solicitudes HTTP con Burp Suite
+![Burp Suite](evidencias/04-burp-http.png)
+
+### 5. Direccionamiento IP de NovaRetail
+![Direccionamiento NovaRetail](evidencias/05-ip-novaretail.png)
+
+### 6. Configuración de la ruta hacia la DMZ
+![Ruta Parrot](evidencias/06-ruta-parrot.png)
+
+### 7. Análisis de tráfico TCP mediante Wireshark
+![Wireshark](evidencias/07-wireshark.png)
+
+### 8. Acceso exitoso a OWASP Juice Shop
+![Juice Shop](evidencias/08-juice-shop.png)
+
+### 9. Verificación de conexiones permitidas y bloqueadas
+![Registros del firewall](evidencias/09-registros-pass-block.png)
+
+### 10. Verificación de bloqueo desde la DMZ
+![Bloqueo DMZ](evidencias/10-bloqueo-dmz.png)
+
+## Conclusión
+
+El laboratorio permitió implementar una infraestructura segmentada mediante pfSense, controlar los flujos de tráfico evaluados y resolver problemas de conectividad entre diferentes subredes.
+
+La experiencia fortaleció los conocimientos prácticos en administración de redes, seguridad perimetral, configuración de firewalls y troubleshooting.
+
+## Proyectos relacionados
+
+- [Operación Centinela I — Auditoría de seguridad web](https://github.com/livisleivacuadra-cpu/operacion-centinela)
+- [Operación Centinela II — Seguridad web y APIs REST](https://github.com/livisleivacuadra-cpu/operacion-centinela-ii)
+
+## Aviso ético
+
+Proyecto académico colaborativo realizado exclusivamente en un entorno virtual autorizado y controlado con fines educativos.
+
+Universidad Latina de Costa Rica — Técnico en Ciberseguridad, 2026.
